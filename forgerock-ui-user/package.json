@@ -3,7 +3,7 @@
   "description": "ForgeRock UI Commons User",
   "private": true,
   "devDependencies": {
-    "eslint": "4.19.1",
+    "eslint": "10.16.0",
     "eslint-config-forgerock": "^1.0.0",
     "eslint-formatter-warning-summary": "^1.0.1",
     "eslint-plugin-lodash": "7.4.0",
