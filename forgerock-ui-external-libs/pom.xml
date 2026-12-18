@@ -287,6 +287,7 @@
                         <configuration>
                             <url>https://cdnjs.cloudflare.com/ajax/libs/backgrid.js/0.3.5/backgrid.min.css</url>
                             <outputDirectory>${project.basedir}/target/external</outputDirectory>
+                            <outputFileName>backgrid.min.less</outputFileName>
                         </configuration>
                     </execution>
                     <execution>
@@ -807,7 +808,7 @@
                             <goal>install-file</goal>
                         </goals>
                         <configuration>
-                            <file>${basedir}/target/external/backgrid.min.css</file>
+                            <file>${basedir}/target/external/backgrid.min.less</file>
                             <groupId>jp.openam.commons.ui.libs</groupId>
                             <artifactId>backgrid.min</artifactId>
                             <version>0.3.5</version>
